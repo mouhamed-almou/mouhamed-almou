@@ -39,18 +39,17 @@ and practical infrastructure labs.
 - HTTPS and SSL/TLS
 - Infrastructure automation
 
-### Programming & Development
-
-![Development](https://skillicons.dev/icons?i=python,js,ts,nodejs,react,nextjs,mongodb)
-
-- Python scripting
-- REST API development
-- Backend development
-- Full-stack applications
-
 ### Development Environment
 
-![Tools](https://skillicons.dev/icons?i=vscode,postman,windows)
+[![Development Environment](https://skillicons.dev/icons?i=linux,ubuntu,bash,vscode)](https://skillicons.dev)
+
+- Linux (Ubuntu) — Primary development environment
+- Bash scripting and automation
+- Visual Studio Code
+- cURL — REST API testing and HTTP diagnostics
+- jq — JSON processing and analysis
+- VirtualBox — Virtualization and isolated environments
+- Windows 11 — Host operating system
 
 ---
 
